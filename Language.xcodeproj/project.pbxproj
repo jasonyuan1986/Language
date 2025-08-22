@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		93BC775F2E585CF800BE1DA9 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 93BC775E2E585CF800BE1DA9 /* SnapKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		93FE53792E4F0A8A00FC5040 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -33,6 +37,8 @@
 		93FE538A2E4F0A8A00FC5040 /* Exceptions for "Language" folder in "Language" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
+				HanziFillView.swift,
+				HanziInkFillView.swift,
 				Info.plist,
 			);
 			target = 93FE53612E4F0A8800FC5040 /* Language */;
@@ -65,6 +71,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				93BC775F2E585CF800BE1DA9 /* SnapKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +132,7 @@
 			);
 			name = Language;
 			packageProductDependencies = (
+				93BC775E2E585CF800BE1DA9 /* SnapKit */,
 			);
 			productName = Language;
 			productReference = 93FE53622E4F0A8800FC5040 /* Language.app */;
@@ -208,6 +216,9 @@
 			);
 			mainGroup = 93FE53592E4F0A8800FC5040;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				93BC775D2E585CF800BE1DA9 /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 93FE53632E4F0A8800FC5040 /* Products */;
 			projectDirPath = "";
@@ -563,6 +574,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		93BC775D2E585CF800BE1DA9 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		93BC775E2E585CF800BE1DA9 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 93BC775D2E585CF800BE1DA9 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 93FE535A2E4F0A8800FC5040 /* Project object */;
 }
